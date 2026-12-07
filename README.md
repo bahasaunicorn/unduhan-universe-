@@ -1,31 +1,129 @@
 # Unduhan Universe
 
-Pusat katalog dan distribusi paket untuk ekosistem Bahasa Unicorn.
+Repositori ini hanya untuk mengunduh rilis resmi. Bukan tempat pengembangan atau kontribusi.
 
-## Status repositori
+**Dilarang melakukan fork, mengubah isi repositori, mengunggah ulang, atau mengirim kontribusi langsung ke sini.**
 
-Repositori memisahkan arsip sumber yang baru diterima dari paket rilis yang sudah siap dipasang. Katalog rilis resmi hanya boleh memuat paket yang berkas, checksum, ukuran, target, lisensi, dan URL-nya sudah diverifikasi.
+Pengembangan dan kontribusi hanya melalui [repositori pusat Unicorn](https://github.com/rasyaatdia/unicorn).
 
-- Katalog rilis: `katalog/katalog-paket.tsv`.
-- Daftar arsip masuk: `katalog/arsip-masuk.tsv`.
-- Katalog target: `katalog/target-paket.tsv`.
-- Pemeriksaan otomatis: `pengujian/uji-katalog.sh`.
+## 12 Bahasa
 
-## Arsip masuk VieUnicorn 26
+1. Indonesia
+2. Inggris
+3. Thailand
+4. Mandarin
+5. Spanyol
+6. Arab
+7. Prancis
+8. Jepang
+9. Korea
+10. Portugis
+11. Jerman
+12. Rusia
 
-Pada 7 Desember 2026, diterima satu bundel VieUnicorn 26 yang berisi 20 arsip patch berurutan dari B46 sampai B50A.6.5. Pemeriksaan integritas arsip dan checksum lulus. Rincian berkas serta hash dicatat di `katalog/arsip-masuk.tsv`, sedangkan batas pemeriksaannya dijelaskan di `panduan/pemeriksaan-arsip-vieunicorn26-b50a-jalur-selfhosting.md`.
+## Struktur Repositori
 
-Bundel ini belum dimasukkan ke katalog rilis resmi. Berkas biner belum diterbitkan di repositori ini dan arsip sumber tidak menyertakan pernyataan lisensi. Jangan menganggapnya sebagai paket yang sudah bisa dipasang melalui katalog installer.
+Setiap bahasa memiliki Bibit dan Pustaka sendiri. Keduanya dipisahkan menjadi ragam baku dan ragam gaul.
 
-Dokumentasi sumber menyatakan B50A.1 sampai B50A.6.5 telah dikonsolidasikan. B50B sampai B50J secara eksplisit masih belum selesai atau belum terbukti; repositori ini tidak menaikkan status tahap tersebut.
+```text
+.
+├── Indonesia/
+│   ├── bibit/
+│   │   ├── baku/
+│   │   └── gaul/
+│   └── pustaka/
+│       ├── baku/
+│       └── gaul/
+├── Inggris/
+│   ├── bibit/
+│   │   ├── baku/
+│   │   └── gaul/
+│   └── pustaka/
+│       ├── baku/
+│       └── gaul/
+├── Thailand/
+│   ├── bibit/
+│   │   ├── baku/
+│   │   └── gaul/
+│   └── pustaka/
+│       ├── baku/
+│       └── gaul/
+├── Mandarin/
+│   ├── bibit/
+│   │   ├── baku/
+│   │   └── gaul/
+│   └── pustaka/
+│       ├── baku/
+│       └── gaul/
+├── Spanyol/
+│   ├── bibit/
+│   │   ├── baku/
+│   │   └── gaul/
+│   └── pustaka/
+│       ├── baku/
+│       └── gaul/
+├── Arab/
+│   ├── bibit/
+│   │   ├── baku/
+│   │   └── gaul/
+│   └── pustaka/
+│       ├── baku/
+│       └── gaul/
+├── Prancis/
+│   ├── bibit/
+│   │   ├── baku/
+│   │   └── gaul/
+│   └── pustaka/
+│       ├── baku/
+│       └── gaul/
+├── Jepang/
+│   ├── bibit/
+│   │   ├── baku/
+│   │   └── gaul/
+│   └── pustaka/
+│       ├── baku/
+│       └── gaul/
+├── Korea/
+│   ├── bibit/
+│   │   ├── baku/
+│   │   └── gaul/
+│   └── pustaka/
+│       ├── baku/
+│       └── gaul/
+├── Portugis/
+│   ├── bibit/
+│   │   ├── baku/
+│   │   └── gaul/
+│   └── pustaka/
+│       ├── baku/
+│       └── gaul/
+├── Jerman/
+│   ├── bibit/
+│   │   ├── baku/
+│   │   └── gaul/
+│   └── pustaka/
+│       ├── baku/
+│       └── gaul/
+├── Rusia/
+│   ├── bibit/
+│   │   ├── baku/
+│   │   └── gaul/
+│   └── pustaka/
+│       ├── baku/
+│       └── gaul/
+├── dist/
+├── katalog/
+├── panduan/
+├── LISENSI-REPOSITORI.md
+├── LISENSI-KONTEN.md
+├── LISENSI-DISTRIBUSI.md
+└── README.md
+```
 
-## Prinsip
+Folder `dist/` menyimpan distribusi perangkat, `katalog/` menyimpan daftar rilis, dan `panduan/` menyimpan panduan unduhan.
 
-1. Jangan menampilkan paket sebagai tersedia jika berkas rilis, checksum, ukuran, URL, dan lisensinya belum diverifikasi.
-2. Setiap paket harus memiliki target yang jelas dan metadata versi.
-3. Arsip masuk tidak otomatis menjadi paket rilis.
-4. Informasi yang belum diverifikasi harus ditandai secara terbuka.
+## Ketentuan
 
-## Pengembangan
-
-Lihat panduan pada direktori `panduan/`.
+- [Lisensi repositori](LISENSI-REPOSITORI.md)
+- [Lisensi konten](LISENSI-KONTEN.md)
+- [Lisensi distribusi](LISENSI-DISTRIBUSI.md)
