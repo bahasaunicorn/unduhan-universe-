@@ -1,0 +1,20 @@
+name: Pemeriksaan Katalog Unduhan
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  periksa:
+    name: Validasi paket dan checksum
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ambil repositori
+        uses: actions/checkout@v4
+      - name: Periksa katalog dan paket
+        run: bash pengujian/uji-katalog.sh
