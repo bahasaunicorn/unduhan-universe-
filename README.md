@@ -28,99 +28,44 @@ Setiap bahasa memiliki Bibit dan Pustaka sendiri. Keduanya dipisahkan menjadi ra
 ```text
 .
 ├── Indonesia/
-│   ├── bibit/
-│   │   ├── baku/
-│   │   └── gaul/
-│   └── pustaka/
-│       ├── baku/
-│       └── gaul/
-├── Inggris/
-│   ├── bibit/
-│   │   ├── baku/
-│   │   └── gaul/
-│   └── pustaka/
-│       ├── baku/
-│       └── gaul/
-├── Thailand/
-│   ├── bibit/
-│   │   ├── baku/
-│   │   └── gaul/
-│   └── pustaka/
-│       ├── baku/
-│       └── gaul/
-├── Mandarin/
-│   ├── bibit/
-│   │   ├── baku/
-│   │   └── gaul/
-│   └── pustaka/
-│       ├── baku/
-│       └── gaul/
-├── Spanyol/
-│   ├── bibit/
-│   │   ├── baku/
-│   │   └── gaul/
-│   └── pustaka/
-│       ├── baku/
-│       └── gaul/
-├── Arab/
-│   ├── bibit/
-│   │   ├── baku/
-│   │   └── gaul/
-│   └── pustaka/
-│       ├── baku/
-│       └── gaul/
-├── Prancis/
-│   ├── bibit/
-│   │   ├── baku/
-│   │   └── gaul/
-│   └── pustaka/
-│       ├── baku/
-│       └── gaul/
-├── Jepang/
-│   ├── bibit/
-│   │   ├── baku/
-│   │   └── gaul/
-│   └── pustaka/
-│       ├── baku/
-│       └── gaul/
-├── Korea/
-│   ├── bibit/
-│   │   ├── baku/
-│   │   └── gaul/
-│   └── pustaka/
-│       ├── baku/
-│       └── gaul/
-├── Portugis/
-│   ├── bibit/
-│   │   ├── baku/
-│   │   └── gaul/
-│   └── pustaka/
-│       ├── baku/
-│       └── gaul/
-├── Jerman/
-│   ├── bibit/
-│   │   ├── baku/
-│   │   └── gaul/
-│   └── pustaka/
-│       ├── baku/
-│       └── gaul/
-├── Rusia/
-│   ├── bibit/
-│   │   ├── baku/
-│   │   └── gaul/
-│   └── pustaka/
-│       ├── baku/
-│       └── gaul/
-├── dist/
+│   ├── bibit/{baku,gaul}/
+│   └── pustaka/{baku,gaul}/
+├── Inggris/ ...
+├── Thailand/ ...
+├── Mandarin/ ...
+├── Spanyol/ ...
+├── Arab/ ...
+├── Prancis/ ...
+├── Jepang/ ...
+├── Korea/ ...
+├── Portugis/ ...
+├── Jerman/ ...
+├── Rusia/ ...
+├── dist/alldevice/
 ├── katalog/
 ├── panduan/
-├── LISENSI-REPOSITORI.md
-├── LISENSI-KONTEN.md
-├── LISENSI-DISTRIBUSI.md
-└── README.md
+├── pengujian/
+└── LISENSI-*.md
 ```
 
-Folder `dist/` menyimpan distribusi perangkat, `katalog/` menyimpan daftar rilis, dan `panduan/` menyimpan panduan unduhan.
+## Katalog unduhan
+
+Installer membaca `katalog/katalog-paket.tsv`. Katalog ini menentukan target perangkat, wilayah, bahasa, ragam, lokasi berkas, ukuran, SHA-256, dan lisensi paket.
+
+- [Format katalog paket](panduan/format-katalog-paket.md)
+- [Pemeriksaan katalog](pengujian/uji-katalog.sh)
+- [Katalog paket](katalog/katalog-paket.tsv)
+- [Daftar target perangkat](katalog/target-paket.tsv)
+
+**Status saat ini:** struktur untuk 12 bahasa dan target Android/Linux telah disiapkan, tetapi direktori konten masih berupa penanda dan katalog belum memuat baris rilis. Paket Bibit, Pustaka, dan `dest` belum tersedia untuk diunduh. Jangan menganggap folder penanda sebagai paket yang sudah terbit.
+
+Jalankan pemeriksaan dari akar repositori:
+
+```sh
+bash pengujian/uji-katalog.sh
+```
+
+Folder `dist/` menyimpan distribusi perangkat, `katalog/` menyimpan daftar rilis, `panduan/` menyimpan panduan, dan `pengujian/` menyimpan pemeriksaan integritas.
 
 ## Ketentuan
 
