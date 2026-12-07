@@ -3,7 +3,7 @@ paket-tunggal	vieunicorn26-b50a-jalur-self-hosting	VieUnicorn26-Paket-Tunggal-B5
 patch	00	00-B46-Native-AOT.zip	B46	B46	74304	4cc401c767f9d8618718bc73226cb82be304016412baed39e43e083c0ecea33d	lulus	terkandung-dalam-arsip-induk
 patch	01	01-B47.1-Graf-Heap.zip	B47.1	B47.1	17065	cdd86a9c279d8b8900f4c851451d25446d447eb3cbe94a6692aa7ac4c080fecb	lulus	terkandung-dalam-arsip-induk
 patch	02	02-B47.2-Graf-Memori-Natif.zip	B47.2	B47.2	74182	6017422426e3e7bcc349fa469556c96d5f1726a05cd6139753e54733bb51f9b5	lulus	terkandung-dalam-arsip-induk
-patch	03	03-B47.2.1-Perbaikan-AArch64.zip	B47.2.1	7189	7d866864fcac2e5c86fdf6c1579bab27a1cfca99cdfcf3af0408d55490822631	lulus	terkandung-dalam-arsip-induk
+patch	03	03-B47.2.1-Perbaikan-AArch64.zip	B47.2.1	B47.2.1	7189	7d866864fcac2e5c86fdf6c1579bab27a1cfca99cdfcf3af0408d55490822631	lulus	terkandung-dalam-arsip-induk
 patch	04	04-B48-Frontend-Seed.zip	B48	B48	41377	4e31c01b246d342919a72d194f22f99f6806f33a690fa5361b8ec3584bf040bb	lulus	terkandung-dalam-arsip-induk
 patch	05	05-B49-Optimasi-Lowering.zip	B49	B49	20189	2fa7e6684145c0e23d7c73c21b42a2167cfbc709a749c44310093ff1313e8bf5	lulus	terkandung-dalam-arsip-induk
 patch	06	06-B50-Kapsul-Tahap1.zip	B50	B50	11194	ad83b7939827008e7f3b215d29a443d5676400f4b45a49f157355e6da039d043	lulus	terkandung-dalam-arsip-induk
@@ -15,7 +15,7 @@ patch	11	11-B50A.4-Perulangan-Native.zip	B50A.4	B50A.4	19407	eb1e6772216cce9289c
 patch	12	12-B50A.5-Cakupan-Lokal.zip	B50A.5	B50A.5	20620	cf9a1e5b6d6e3681c6585975e2209733eaae043f851a73c12a688c0316d31dba	lulus	terkandung-dalam-arsip-induk
 patch	13	13-B50A.6-Aritmetika-Integer.zip	B50A.6	B50A.6	19218	e759c5f803ddcd924835145ce13f4528fc617d48b9089b47f2b821ac5d48c4b0	lulus	terkandung-dalam-arsip-induk
 patch	14	14-B50A.6.1-Integer-64.zip	B50A.6.1	B50A.6.1	64483	18b286392c0693b9e995145ce13f4528fc617d48b9089b47f2b821ac5d48c4b0	lulus	terkandung-dalam-arsip-induk
-patch	15	15-B50A.6.2-Desimal-IEEE754.zip	B50A.6.2	B50A.6.2	44584	4d4468a58571efb01d4585a34a7ea3de33c0d16dcd9c?	lulus	terkandung-dalam-arsip-induk
+patch	15	15-B50A.6.2-Desimal-IEEE754.zip	B50A.6.2	B50A.6.2	44584	4d4468a58571efb01d4585a34a7ea3de33c0d16dcd9f?	lulus	terkandung-dalam-arsip-induk
 patch	16	16-B50A.6.3-Formatter-Desimal.zip	B50A.6.3	B50A.6.3	26286	bd551b1ad035ed72f19abdb5a672b41b?	lulus	terkandung-dalam-arsip-induk
 patch	17	17-B50A.6.3.1-Perbaikan-Formatter.zip	B50A.6.3.1	B50A.6.3.1	15448	849a72ac5d09d2e4a49e91265a3d8289c1d50a4f2ad6e3e5a84101d435dc103c	lulus	terkandung-dalam-arsip-induk
 patch	18	18-B50A.6.4-ABI-Campuran.zip	B50A.6.4	B50A.6.4	28324	4b29e14d79251fed0f37c3b202fa210971e8ab2407d4f307d01284636d10a383	lulus	terkandung-dalam-arsip-induk
