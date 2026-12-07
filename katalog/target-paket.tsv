@@ -1,5 +1,6 @@
 target	profil_program	status_uji	arsitektur
 android-termux-aarch64	gokil	lulus	aarch64
+android-termux-x86_64	anjai	dalam-pengujian	x86_64
 android-native-aarch64	gokil	lulus	aarch64
 linux-aarch64	gokil	lulus	aarch64
 linux-armv7	gokil	lulus	armv7
@@ -22,4 +23,3 @@ linux-s390x	umum	lulus	s390x
 linux-loongarch64	umum	lulus	loongarch64
 linux-ppc64	umum	lulus	ppc64
 linux-mips64el	umum	lulus	mips64el
-linux-mipsel	umum	lulus	mipsel
