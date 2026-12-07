@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-akar="$(cd "$(dirname "\${BASH_SOURCE[0]}")/.." && pwd)"
+akar="$(cd "$(dirname "$0")/.." && pwd)"
 katalog="$akar/katalog/katalog-paket.tsv"
 target="$akar/katalog/target-paket.tsv"
 merah='\033[31m'
@@ -22,16 +22,31 @@ header="$(printf 'id\011versi\011kategori\011target\011benua\011negara\011bahasa
 header_target="$(printf 'target\011profil_program\011status_uji\011arsitektur')"
 [[ "$(head -n 1 "$katalog")" == "$header" ]] || gagal "header katalog paket tidak sesuai skema 15 kolom"
 [[ "$(head -n 1 "$target")" == "$header_target" ]] || gagal "header target paket tidak sesuai"
+awk -F "$tab" 'NR > 1 && NF != 15 { exit 1 }' "$katalog" || gagal "ada baris katalog yang bukan 15 kolom"
 berhasil "struktur katalog dan target valid"
 
 jumlah=0
-declare -A id_terpakai=()
-while IFS="$tab" read -r id versi kategori sasaran benua negara bahasa ragam url sha ukuran lisensi bahasa_pengguna bahasa_program status; do
-  [[ -z "\${id:-}" ]] && continue
+sudah=" "
+ambil_kolom() { printf '%s\n' "$line" | cut -f "$1"; }
+while IFS= read -r line; do
+  [[ -z "$line" ]] && continue
   jumlah=$((jumlah + 1))
+  id="$(ambil_kolom 1)"
+  versi="$(ambil_kolom 2)"
+  kategori="$(ambil_kolom 3)"
+  sasaran="$(ambil_kolom 4)"
+  negara="$(ambil_kolom 6)"
+  bahasa="$(ambil_kolom 7)"
+  ragam="$(ambil_kolom 8)"
+  url="$(ambil_kolom 9)"
+  sha="$(ambil_kolom 10)"
+  ukuran="$(ambil_kolom 11)"
+  lisensi="$(ambil_kolom 12)"
+  status="$(ambil_kolom 15)"
+
   [[ "$id" =~ ^[A-Za-z0-9][A-Za-z0-9._-]{0,99}$ ]] || gagal "id paket tidak aman"
-  [[ -z "\${id_terpakai[$id]+x}" ]] || gagal "id paket ganda: $id"
-  id_terpakai[$id]=1
+  case "$sudah" in *" $id "*) gagal "id paket ganda: $id" ;; esac
+  sudah="$sudah$id "
   [[ "$kategori" == "bibit" || "$kategori" == "pustaka" || "$kategori" == "dest" ]] || gagal "kategori tidak dikenal: $kategori"
   [[ -n "$versi" && -n "$lisensi" && -n "$status" ]] || gagal "metadata wajib kosong untuk $id"
   [[ "$sha" =~ ^[a-fA-F0-9]{64}$ ]] || gagal "SHA-256 tidak valid untuk $id"
@@ -57,8 +72,8 @@ while IFS="$tab" read -r id versi kategori sasaran benua negara bahasa ragam url
   [[ -f "$berkas" ]] || gagal "berkas paket tidak ditemukan: $url"
   ukuran_aktual="$(wc -c < "$berkas" | tr -d ' ')"
   [[ "$ukuran_aktual" == "$ukuran" ]] || gagal "ukuran $id tidak cocok (katalog=$ukuran aktual=$ukuran_aktual)"
-  hash_aktual="$(sha256sum "$berkas" | awk '{print $1}')"
-  [[ "\${hash_aktual,,}" == "\${sha,,}" ]] || gagal "SHA-256 $id tidak cocok"
+  hash_aktual="$(sha256sum "$berkas" | cut -d ' ' -f 1)"
+  [[ "$(printf '%s' "$hash_aktual" | tr 'A-F' 'a-f')" == "$(printf '%s' "$sha" | tr 'A-F' 'a-f')" ]] || gagal "SHA-256 $id tidak cocok"
   unzip -tqq "$berkas" >/dev/null || gagal "arsip ZIP rusak: $url"
   berhasil "paket $id tervalidasi"
 done < <(tail -n +2 "$katalog")
