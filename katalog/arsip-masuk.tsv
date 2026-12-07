@@ -1,0 +1,16 @@
+jenis	id	berkas	versi	tahap	ukuran_byte	sha256	status_integritas	status_publikasi
+paket-tunggal	vieunicorn26-b50a-jalur-self-hosting	VieUnicorn26-Paket-Tunggal-B50A-J-Jalur-SelfHosting.zip	B50A.1-B50A.6.5	B46-B50A.6.5	606486	5ae7a0cd0d4f74f36fe8af9c852d86e41cf000fae9c9885b648c6452156986c0	lulus	menunggu-publikasi-biner
+patch	00	00-B46-Native-AOT.zip	B46	B46	74304	4cc401c767f9d8618718bc73226cb82be304016412baed39e43e083c0ecea33d	lulus	terkandung-dalam-arsip-induk
+patch	01	01-B47.1-Graf-Heap.zip	B47.1	B47.1	17065	cdd86a9c279d8b8900f4c851451d25446d447eb3cbe94a6692aa7ac4c080fecb	lulus	terkandung-dalam-arsip-induk
+patch	02	02-B47.2-Graf-Memori-Natif.zip	B47.2	B47.2	74182	6017422426e3e7bcc349fa469556c96d5f1726a05cd6139753e54733bb51f9b5	lulus	terkandung-dalam-arsip-induk
+patch	03	03-B47.2.1-Perbaikan-AArch64.zip	B47.2.1	B47.2.1	7189	7d866864fcac2e5c86fdf6c1579bab27a1cfca99cdfcf3af0408d55490822631	lulus	terkandung-dalam-arsip-induk
+patch	04	04-B48-Frontend-Seed.zip	B48	B48	41377	4e31c01b246d342919a72d194f22f99f6806f33a690fa5361b8ec3584bf040bb	lulus	terkandung-dalam-arsip-induk
+patch	05	05-B49-Optimasi-Lowering.zip	B49	B49	20189	2fa7e6684145c0e23d7c73c21b42a2167cfbc709a749c44310093ff1313e8bf5	lulus	terkandung-dalam-arsip-induk
+patch	06	06-B50-Kapsul-Tahap1.zip	B50	B50	11194	ad83b7939827008e7f3b215d29a443d5676400f4b45a49f157355e6da039d043	lulus	terkandung-dalam-arsip-induk
+patch	07	07-B50A.1-ABI-AArch64.zip	B50A.1	B50A.1	10498	9cef845cb476ee64cff6cc333f1f59e0ddd57f9a5fbc945c5828ccbf3d849c2b	lulus	terkandung-dalam-arsip-induk
+patch	08	08-B50A.2-Integrasi-Rekursi.zip	B50A.2	B50A.2	17928	e7acf23d65a6e717c719b82f7ecafa121e20d581625f846a94736d03c761cb23	lulus	terkandung-dalam-arsip-induk
+patch	09	09-B50A.2.1-ABI-Dua-Arsitektur.zip	B50A.2.1	B50A.2.1	27237	301998b38243453416342419cc2543b91d96e51060b4df6937b1eadb3b9ae94a	lulus	terkandung-dalam-arsip-induk
+patch	10	10-B50A.3-Stack-25-Parameter.zip	B50A.3	B50A.3	26264	5d8957edf59e886e8f966b05b9309733eaae043f851a73c12a688c0316d31dba	lulus	terkandung-dalam-arsip-induk
+patch	11	11-B50A.4-Perulangan-Native.zip	B50A.4	B50A.4	19407	eb1e6772216cce9289ceccd04b4c30a97404d75aead745667cce35d74ea84e59	lulus	terkandung-dalam-arsip-induk
+patch	12	12-B50A.5-Cakupan-Lokal.zip	B50A.5	B50A.5	20620	cf9a1e5b6d6e3681c6585975e2209733eaae043f851a73c12a688c0316d31dba	lulus	terkandung-dalam-arsip-induk
+patch	13	13-B50A.6-Aritmetika-Integer.zip	B50A.6	B50A.6	19218	e759c5f803ddcd924835145f44fa4f9a...?
